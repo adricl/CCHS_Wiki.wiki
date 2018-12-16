@@ -1,0 +1,32 @@
+<h1>Laser Cutter V2</h1>
+
+<div class="level1">
+<p>Machine available for use :) Please contact the Project Champions (Tim E, Brian G) if you would like to work on the LCV2</p>
+</div>
+
+<h3>Documentation</h3>
+
+<div class="level3">
+<p>Documentation for the Laser Cutter V2 can be found <a class="urlextern" href="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_Documentation_07042016.pdf" rel="nofollow" title="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_Documentation_07042016.pdf">HERE</a> (last updated 07/04/2016)</p>
+
+<p>Instructions for how to edit / update the documentation can be found on the Laser Cutter V2 Trello Board, found <a class="urlextern" href="https://trello.com/b/pImNHUio/laser-cutter-v2" rel="nofollow" title="https://trello.com/b/pImNHUio/laser-cutter-v2">HERE</a></p>
+</div>
+
+<h3>Tutorials</h3>
+
+<div class="level3">
+<p>Guide for installing and configuring CamBam for use with the LCV2, found <a class="urlextern" href="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_CamBam_setup_07042016.pdf" rel="nofollow" title="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_CamBam_setup_07042016.pdf">HERE</a></p>
+
+<p>Basic guide for doing a simple cut / engrave in CamBam and exporting the GCode for the LCV2, found <a class="urlextern" href="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_CamBam_tutorial_07042016.pdf" rel="nofollow" title="http://www.hackmelbourne.org/wp-content/uploads/2016/04/LCV2_CamBam_tutorial_07042016.pdf">HERE</a></p>
+</div>
+
+<h3>Contact</h3>
+
+<div class="level3">
+<p>Contact details for the project champions can be found inside the documentation linked above.</p>
+
+<hr />
+<p><a class="media" href="/wiki/lib/exe/detail.php?id=doc%3Atools%3Alaser_cutter2&amp;media=doc:tools:20150805_193507.jpg" title="doc:tools:20150805_193507.jpg"><img alt="Redsail M400" class="mediaright" src="/wiki/lib/exe/fetch.php?w=500&amp;tok=66927f&amp;media=doc:tools:20150805_193507.jpg" title="Redsail M400" width="500" /></a></p>
+
+<p>This page contains the project information and documentation for the laser cutter kindly donated to the CCHS by James Muraca on the 01/08/2015.</p>
+</div>
