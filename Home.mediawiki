@@ -1,0 +1,103 @@
+<h2>CCHS Wiki</h2>
+
+<div class="level2">
+<p>Welcome to the Connected Community Hackerspace wiki. Members of CCHS can use this wiki to collaborate and share information.</p>
+</div>
+
+<h2>Official Information</h2>
+
+<div class="level2">
+<p>For official information about CCHS or an introduction to the hackerspace, please see <a class="urlextern" href="http://www.hackmelbourne.org/" rel="nofollow" title="http://www.hackmelbourne.org/">http://www.hackmelbourne.org/</a>.</p>
+
+<p><b>Information on this wiki is unofficial, property of the submitting author, and not endorsed by CCHS.</b></p>
+</div>
+
+<h2>Documentation</h2>
+
+<div class="level2">
+<p>Documentation for things at CCHS that you might want to use.</p>
+</div>
+
+<h3>Tool Documentation</h3>
+
+<div class="level3">
+<p>&lt;catlist doc:tools -noNSInBold -noHead -noAddPageButton -sortAscending -forceLinks&gt;</p>
+</div>
+
+<h3>Wiki Documentation</h3>
+
+<div class="level3">
+<p>&lt;catlist wiki -noNSInBold -noHead -noAddPageButton -sortAscending -forceLinks&gt;</p>
+</div>
+
+<h3>Other Documentation</h3>
+
+<div class="level3">
+<p>&lt;catlist doc -excluns:&quot;doc:tools&quot; -noNSInBold -noHead -noAddPageButton -sortAscending -forceLinks&gt;</p>
+</div>
+
+<h2>Projects</h2>
+
+<div class="level2">&nbsp;</div>
+
+<h3>CCHS Projects</h3>
+
+<div class="level3">
+<p>These are projects maintained at CCHS for all members to use.</p>
+
+<p>See also the <a class="wikilink1" href="#tool_documentation" title="start ↵">Tool Documentation section</a>, which contains information on <em>how to use</em> some of these projects (rather than technical information on how they are put together).</p>
+
+<p>&lt;catlist project:cchs -noNSInBold -noHead -noAddPageButton -sortAscending&gt;</p>
+</div>
+
+<h3>Member Projects</h3>
+
+<div class="level3">
+<p>These are members&#39; individual projects. Some are still located at CCHS, some aren&#39;t.</p>
+
+<p>&lt;catlist project:member -excluns:&quot;project:member:dormant&quot; -noNSInBold -noHead -noAddPageButton -forceLinks -sortAscending&gt;</p>
+</div>
+
+<h3>Dormant Projects</h3>
+
+<div class="level3">
+<p>&quot;Dormant&quot; projects haven&#39;t been hacked on in a while. If you&#39;re interested, maybe find the author and see if they&#39;re interested in updating or collaborating?</p>
+
+<p>&lt;catlist project:member:dormant -noNSInBold -noHead -noAddPageButton -forceLinks -sortAscending&gt;</p>
+</div>
+
+<h2>Workshops</h2>
+
+<div class="level2">
+<p>Existing or proposed workshops running at the CCHS</p>
+
+<p>&lt;catlist workshop -noNSInBold -noHead -noAddPageButton -sortAscending&gt;</p>
+</div>
+
+<h2>Information</h2>
+
+<div class="level2">
+<p>Useful information and resources (not CCHS-specific):</p>
+
+<p>&lt;catlist info -noNSInBold -noHead -noAddPageButton -sortAscending&gt;</p>
+</div>
+
+<h2>Wiki Updates</h2>
+
+<div class="level2">&nbsp;</div>
+
+<h3>Recent Changes</h3>
+
+<div class="level3">{{changes&gt;count=5&amp;type = create, edit, minor}}</div>
+
+<h3>&quot;Fix Me!&quot;</h3>
+
+<div class="level3">
+<p>These pages have a <img alt="FIXME" class="icon" src="/wiki/lib/images/smileys/fixme.gif" /> flag on them (to add a flag, insert the text &lt;nowiki&gt;<img alt="FIXME" class="icon" src="/wiki/lib/images/smileys/fixme.gif" />&lt;/nowiki&gt; on the page.) Can you update the page to fix it?</p>
+{{pagequery&gt; ^wiki ^start FIXME;fulltext;sort=ns,title;cols=1;proper=head;bullet=square;display={title} ({date:modified});hidejump}}</div>
+
+<h3>&quot;Delete Me!&quot;</h3>
+
+<div class="level3">
+<p>These pages have a <img alt="DELETEME" class="icon" src="/wiki/lib/images/smileys/delete.gif" /> flag on them (to add a flag, insert the text &lt;nowiki&gt;<img alt="DELETEME" class="icon" src="/wiki/lib/images/smileys/delete.gif" />&lt;/nowiki&gt; on the page.) Can you improve the page? Do you agree it should be deleted?</p>
+{{pagequery&gt; ^wiki ^start DELETEME;fulltext;sort=ns,title;cols=1;proper=head;bullet=square;display={title} ({date:modified});hidejump}}</div>
